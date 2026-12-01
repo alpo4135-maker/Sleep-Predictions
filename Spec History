@@ -1,0 +1,38 @@
+**Spec History
+
+
+
+Inputs (user): 
+Age (18-25,25-45,45-65)
+Gender (men, women)
+Occupation (government, professional such as lawyers doctors etc, farmer, industrial/construction, business/service worker, student, other)
+Smoking (yes or no)
+drinking (yes or no)
+Pet ownership(yes or no) 
+Time of pet ownership (years)
+
+
+
+Outputs:
+Predicted sleep quality now
+Suggestions of changes to improve sleep quality (which categories)
+Graph of comparison of before and after changes
+
+Notes:
+PSQI > 5 and AIS > 6 indicate poor sleep/insomnia risk based on study definitions 
+
+Standards to incorporate: 
+S2: Decide what to include and what to ignore: identify a model’s assumptions and judge whether they’re reasonable for the situation. 
+
+
+I'd like Python code that takes our data and correlates certain factors with sleep quality then gives the user their current predicted sleep quality based on what factors they input, and which factors they can change to improve their sleep quality.
+
+Model: Planar bicircular model: Earth at the origin of an Earth-centered frame, the Moon and the Sun each on prescribed circular orbits in the same plane. The spacecraft feels Earth, Moon, and Sun gravity. Include the indirect terms (the Sun's and Moon's acceleration of Earth), since the frame is centered on Earth. Use km and s.
+
+Mission. Start in a 200 km circular low Earth orbit, with a single tangential departure burn. The goal is a 100 km circular lunar orbit. Capture Δv = speed relative to the Moon at closest approach minus circular speed at 100 km altitude. Count a trajectory as "captured" if its two-body energy relative to the Moon stays negative for at least one lunar orbit. Log departure Δv, capture Δv, total Δv, and time of flight for every run.
+
+Numerics. scipy.integrate.solve_ivp with tight tolerances.
+
+Plots. (a) (b) A capture map: departure speed vs. phase, colored by capture Δv. (c) Total Δv vs. time of flight for all successful runs.
+
+Please propose a plan and file structure before writing code. Keep the physics in small, separate functions that I can test by hand.
