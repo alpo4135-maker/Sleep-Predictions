@@ -38,7 +38,7 @@ Example user: 20-year-old male student who smokes, drinks, and has owned a pet f
 
 `make_plots.py` draws the before/after bar chart. `main.py` asks the questions on the command line and prints the feedback.
 
-A few simplifications are worth knowing about:
+A few simplifications are worth noting:
 
 - We take a plain average, so every factor counts equally. A fitted regression would weight them by how much they matter.
 - Each factor is looked up by itself. We ignore that factors overlap (students are young, for example).
