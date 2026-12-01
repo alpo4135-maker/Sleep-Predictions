@@ -25,7 +25,7 @@ Standards to incorporate:
 S2: Decide what to include and what to ignore: identify a model’s assumptions and judge whether they’re reasonable for the situation. 
 
 
-I'd like Python code that takes our data and correlates certain factors with sleep quality then gives the user their current predicted sleep quality based on what factors they input, and which factors they can change to improve their sleep quality. Use this code, table 1 and table 3 to retreive all data. 
+I'd like Python code that takes our data and correlates certain factors with sleep quality then gives the user their current predicted sleep quality based on what factors they input, and which factors they can change to improve their sleep quality. Use this link: https://pmc.ncbi.nlm.nih.gov/articles/PMC4363513/, table 1 and table 3 to retreive all data. 
 
 Model: Planar bicircular model: Earth at the origin of an Earth-centered frame, the Moon and the Sun each on prescribed circular orbits in the same plane. The spacecraft feels Earth, Moon, and Sun gravity. Include the indirect terms (the Sun's and Moon's acceleration of Earth), since the frame is centered on Earth. Use km and s.
 
