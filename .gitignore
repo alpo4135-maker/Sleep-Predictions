@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+.pytest_cache/
+figures/my_result.png
