@@ -39,6 +39,8 @@ This project is mostly **Process** and **Analyze**. Process: `build_factor_table
 - *Suggesting a pet.* Owning a pet for over 3 years has the lowest rate in the whole table (20.7%), but new owners (<1 year, 34.4%) do worse than non-owners (32.2%). We can't tell whether pets help or whether people who keep pets for years were already different, so we decided not to give that advice.
 - *Weighting factors by importance* (a stretch idea). We'd need data on how the factors combine, which neither paper gives; the leave-one-out check showed equal weights don't change our conclusions.
 
+**AI use statement.** We used Claude (Anthropic's Claude Code, models Claude Sonnet 5.5 in November and Claude Opus 5.5 on December 2, 2026) throughout this project. On December 2, Claude rebuilt the code into the six files in the file map, wrote the README and the December 2 entry in `spec_history.md`, drafted this report, and committed the work and opened the pull request in our repository. That is why Claude appears as a co-author in the repository's commit history. The project idea, the questions, the choice of the two studies, and the hand-copied data tables are ours. Every number in the data files was checked against both source papers (Sun et al. 2015 and Tang et al. 2026) on December 2, and all of them match. Each of us reviewed the code and the report before submitting, and the AI audit sections below describe specific places where our judgment changed what the AI produced.
+
 # File map
 
 *Team section.*
