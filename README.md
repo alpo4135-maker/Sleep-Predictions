@@ -51,8 +51,9 @@ Packages: pandas, numpy, matplotlib, pytest (`requirements.txt`). All data is in
 
 ## Where the data comes from
 
-- **Age, gender, occupation, smoking, drinking:** Sun et al. (2015), "Sleep duration and quality among different occupations: China national study," *PLOS ONE* 10(3): e0117700, Table 1, column "Poor quality prevalence" (PSQI > 5). https://pmc.ncbi.nlm.nih.gov/articles/PMC4363513/ Copied into `data/sun2015_table1.csv`; Table 2 (mean PSQI by job) into `data/sun2015_table2.csv`.
-- **Pet ownership and years owned:** Tang et al. (2026), "Pet ownership, pet-related characteristics, and sleep quality among older adults in China," *Frontiers in Veterinary Science*, Table 1 (non-owners) and Table 3 (years owned), insomnia = Athens Insomnia Scale > 6. https://pmc.ncbi.nlm.nih.gov/articles/PMC12908031/ Copied into `data/tang2026_pet.csv`.
+- **Age, gender, occupation, smoking, drinking:** Sun W, Yu Y, Yuan J, Li C, Liu T, Lin D, Lau A, Zhong C, Xu T, Shan G. (2015), "Sleep Duration and Quality among Different Occupations: China National Study," *PLoS ONE* 10(3): e0117700, doi:10.1371/journal.pone.0117700, Table 1, column "Poor quality prevalence" (PSQI > 5). https://pmc.ncbi.nlm.nih.gov/articles/PMC4363513/ Copied into `data/sun2015_table1.csv`; Table 2 (mean PSQI by job) into `data/sun2015_table2.csv`.
+- **Pet ownership and years owned:** Tang Y, Zhu N, Jin M, Ren Z, Lu J, Xu L, Xie L, Pan J. (2026), "Pet ownership, pet-related characteristics, and sleep quality among older adults in China: a nationwide cross-sectional study," *Frontiers in Veterinary Science* 12: 1721332, doi:10.3389/fvets.2025.1721332, Table 1 (non-owners) and Table 3 (years owned), insomnia = Athens Insomnia Scale > 6. https://pmc.ncbi.nlm.nih.gov/articles/PMC12908031/ Copied into `data/tang2026_pet.csv`.
+- Tang et al.'s "Insomnia N (%)" column is a percent of the insomnia group, so we compute each group's rate from the counts (e.g. 73 / 212 = 34.43%). Its Table 3 insomnia counts add to 185, one more than Table 1's 184; this moves a rate by under 0.3 points.
 - Where a paper's text and table disagree (Sun et al. text: professionals 20.25%, women 28.87%; Table 1: 30.25%, 28.27%) we used the table.
 
 This is an average of group rates, **not** a probability or a medical prediction.
